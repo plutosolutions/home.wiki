@@ -1,1 +1,0 @@
-asp.net,asp.core,C#,PHP,Java,node.js,webpack,react,babel-core,babel-loader,babel-preset-es2015,babel-preset-react,redux,css-loader,extract-text-webpack-plugin,html-webpack-plugin,node-sass,react,react-dom,sass-loader,style-loader,webpack-dev-server,html5,css3,es5,es6,es2015,typescript,web-api,restful,automation-test,selenium-web-driver,cucumber,appium
