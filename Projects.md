@@ -7,21 +7,23 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-## JavaScript Development
-* [TypeScript Development Server](https://www.youtube.com/watch?v=dK9HbMv5ztk&list=PL2kpAKrPYH0T3UE5EVLUOFFfUh6wxrB2F)
-* [JavaScript Development Server](https://github.com/plutosolutions/pluto-javascript-server/wiki)
-* [React Development Server](https://github.com/plutosolutions/pluto-react-server/wiki)
+## JavaScript/TypeScript Development
+* [TypeScript Development Server](https://goo.gl/BNxwQY)
+* [JavaScript Development Server](https://goo.gl/Y1xqTq)
+* [React Development Server](https://goo.gl/KYNbU9)
 * [Redux Development Server]
 * [Angular 2.0 Development Server]
 * [Angular JS Development Server]
 
 ## ASP.NET Core Development
-* [ASP.NET Core C# Development](https://github.com/plutosolutions/pluto-dashboard-core/wiki)
-* [nopCommerce for eCommerce Project Development](https://github.com/plutosolutions/nopCommerce-project/wiki)
+* [ASP.NET Core C# Development](https://goo.gl/SyabGU)
 
 ## ASP.NET MVC Development
-* [ASP.NET MVC C# Development](https://github.com/plutosolutions/pluto-dashboard/wiki)
+* [ASP.NET MVC C# Development](https://goo.gl/iQWpRf)
 
-## PHP Development
-* [Magento for PHP eCommerce Project Development](https://github.com/plutosolutions/magento/wiki)
-* [Drupal for PHP CMS Project Develoment](https://github.com/plutosolutions/drupal/wiki)
+## eCommerce
+* [nopCommerce ASP.NET](https://goo.gl/q1dUZg)
+* [Magento PHP](https://goo.gl/oVjFRU)
+
+## CMS
+* [Drupal PHP](https://goo.gl/j3WPf4)
