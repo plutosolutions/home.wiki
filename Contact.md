@@ -10,4 +10,4 @@
 * Website http://www.plutosols.com
 * Facebook: https://www.facebook.com/plutosols
 * Email: contact@plutosols.com
-* LinkedIn: www.linkedin.com/in/kajornjit
+* LinkedIn: [www.linkedin.com](https://goo.gl/DsBsmk)
