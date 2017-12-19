@@ -8,7 +8,7 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-Welcome to **Pluto Solutions** GitHub. We are living in Chiang Mai of Northern Thailand. We are passionate in Software Development, Research and Development the latest technology. We are currently working about Remote work, full stack development, offshore development, website development, and custom software development. Feel free to contact us. 
+Welcome to **Pluto Solutions** GitHub. We are living in Chiang Mai of Northern Thailand. We are passionate in **Software Development**, **Research and Development** the latest technology. We are currently working about **Remote work**, **offshore development**, full stack development, website development, and custom software development, see more detail in [Services](https://goo.gl/EY1eSK). Feel free to contact us. 
 
 ![Pluto Solutions](https://github.com/plutosolutions/plutoSolutions-common/blob/master/images/logo%203d%201280x720/pluto-logo-quartz%201280x720.png)
 
