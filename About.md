@@ -1,10 +1,11 @@
-[Home](https://github.com/plutosolutions/home/wiki/Home) | 
-[Projects](https://github.com/plutosolutions/home/wiki/Projects) | 
-[Services](https://github.com/plutosolutions/home/wiki/Services) |
-[About](https://github.com/plutosolutions/home/wiki/About) | 
-[Contact](https://github.com/plutosolutions/home/wiki/Contact) | 
-[Facebook](https://www.facebook.com/plutosols/) | 
-[Twitter](https://twitter.com/plutosols)
+[Home](https://goo.gl/D3hyXJ) | 
+[Projects](https://goo.gl/zj69QM) | 
+[Services](https://goo.gl/EY1eSK) |
+[About](https://goo.gl/N7nCzh) | 
+[Contact](https://goo.gl/ePNU5R) | 
+[Facebook](https://goo.gl/AqL5ty) | 
+[Twitter](https://goo.gl/h8iyRJ) | 
+[Website](https://goo.gl/qqwh6k) | 
 
 We are living in Chiang Mai of Northern Thailand. We are passionate in Software Development, Research and Development the latest technology. We are currently working about Remote work, full stack development, offshore development, website development, and custom software development. Feel free to contact us.
 
