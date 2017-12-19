@@ -1,8 +1,8 @@
 [Home](https://github.com/plutosolutions/home/wiki/Home) | 
 [Projects](https://github.com/plutosolutions/home/wiki/Projects) | 
 [Services](https://github.com/plutosolutions/home/wiki/Services) |
-[About](https://github.com/plutosolutions/home/wiki/About)
-[Contact](https://github.com/plutosolutions/home/wiki/Contact)
+[About](https://github.com/plutosolutions/home/wiki/About) | 
+[Contact](https://github.com/plutosolutions/home/wiki/Contact) | 
 
 ## Welcome to Pluto Solutions.
 
