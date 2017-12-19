@@ -9,7 +9,7 @@
 [Website](https://goo.gl/qqwh6k) | 
 
 ## JavaScript/TypeScript Development
-* [TypeScript Development Server](https://goo.gl/BNxwQY)
+* [TypeScript Development Server](https://goo.gl/Bg8N8f)
 * [JavaScript Development Server](https://goo.gl/Y1xqTq)
 * [React Development Server](https://goo.gl/KYNbU9)
 * [Redux Development Server]
