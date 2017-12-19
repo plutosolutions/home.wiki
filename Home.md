@@ -1,3 +1,9 @@
+[Home](https://github.com/plutosolutions/home/wiki/Home) | 
+[Projects](https://github.com/plutosolutions/home/wiki/Projects) | 
+[Services](https://github.com/plutosolutions/home/wiki/Services) |
+[About](https://github.com/plutosolutions/home/wiki/About)
+[Contact](https://github.com/plutosolutions/home/wiki/Contact)
+
 ## Welcome to Pluto Solutions.
 
 We are living in Chiang Mai of Northern Thailand. We are passionate in Software Development, Research and Development the latest technology. We are currently working about Remote work, full stack development, offshore development, website development, and custom software development. Feel free to contact us. 
