@@ -3,6 +3,7 @@
 [Services](https://github.com/plutosolutions/home/wiki/Services) |
 [About](https://github.com/plutosolutions/home/wiki/About) | 
 [Contact](https://github.com/plutosolutions/home/wiki/Contact) | 
+[Facebook](https://www.facebook.com/plutosols/)
 
 ## JavaScript Development
 * [TypeScript Development Server](https://www.youtube.com/watch?v=dK9HbMv5ztk&list=PL2kpAKrPYH0T3UE5EVLUOFFfUh6wxrB2F)
