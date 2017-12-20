@@ -8,7 +8,7 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-## JavaScript/TypeScript Development
+**JavaScript/TypeScript Development**
 * [TypeScript Development Server](https://goo.gl/Bg8N8f)
 * [JavaScript Development Server](https://goo.gl/Y1xqTq)
 * [React Development Server](https://goo.gl/KYNbU9)
@@ -16,10 +16,10 @@
 * [Angular 2.0 Development Server]
 * [Angular JS Development Server]
 
-## ASP.NET Core Development
+**ASP.NET Core Development**
 * [ASP.NET Core C# Development](https://goo.gl/SyabGU)
 
-## Opensource eCommerce and CMS
+**Opensource eCommerce and CMS**
 * [nopCommerce](https://goo.gl/q1dUZg)
 * [Magento](https://goo.gl/oVjFRU)
 * [Drupal](https://goo.gl/j3WPf4)
