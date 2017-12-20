@@ -19,12 +19,7 @@
 ## ASP.NET Core Development
 * [ASP.NET Core C# Development](https://goo.gl/SyabGU)
 
-## ASP.NET MVC Development
-* [ASP.NET MVC C# Development](https://goo.gl/iQWpRf)
-
-## eCommerce
-* [nopCommerce ASP.NET](https://goo.gl/q1dUZg)
-* [Magento PHP](https://goo.gl/oVjFRU)
-
-## CMS
-* [Drupal PHP](https://goo.gl/j3WPf4)
+## Opensource eCommerce and CMS
+* [nopCommerce](https://goo.gl/q1dUZg)
+* [Magento](https://goo.gl/oVjFRU)
+* [Drupal](https://goo.gl/j3WPf4)
