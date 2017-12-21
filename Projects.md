@@ -19,7 +19,7 @@
 **ASP.NET Core Development**
 * [ASP.NET Core C# Development](https://goo.gl/SyabGU)
 
-**Opensource eCommerce and CMS**
+**eCommerce and CMS**
 * [nopCommerce](https://goo.gl/q1dUZg)
 * [Magento](https://goo.gl/oVjFRU)
 * [Drupal](https://goo.gl/j3WPf4)
