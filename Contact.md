@@ -11,4 +11,4 @@
 * Website http://www.plutosols.com
 * Facebook: https://www.facebook.com/plutosols
 * Email: contact@plutosols.com
-* LinkedIn: [www.linkedin.com](https://goo.gl/DsBsmk)
+* LinkedIn: [https://www.linkedin.com/company/pluto-solutions/](https://www.linkedin.com/company/pluto-solutions/)
