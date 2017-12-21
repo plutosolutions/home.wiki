@@ -12,8 +12,8 @@
 * [TypeScript Development Server](https://goo.gl/Bg8N8f)
 * [JavaScript Development Server](https://goo.gl/Y1xqTq)
 * [React Development Server](https://goo.gl/KYNbU9)
+* [Angular 2.0 Development Server](https://goo.gl/j1cNH4)
 * [Redux Development Server]
-* [Angular 2.0 Development Server]
 * [Angular JS Development Server]
 
 **ASP.NET Core Development**
