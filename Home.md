@@ -14,4 +14,4 @@ We are working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Node.js
 
 We are living in Chiang Mai, a creative city of Northern Thailand.
 
-![Pluto Solutions](https://github.com/plutosolutions/plutoSolutions-common/blob/master/images/logo%203d%201280x720/pluto-logo-quartz%201280x720.png)
+![Pluto Solutions](https://github.com/plutosolutions/plutoSolutions-common/blob/master/images/color%202.0/linkedin%20cover%201536x768%20-%20text.png)
