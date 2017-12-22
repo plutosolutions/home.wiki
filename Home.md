@@ -8,10 +8,10 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-We are living in Chiang Mai of Northern Thailand. We are passionate in software development, research and development. We are currently working about **remote work**, **offshore development**, full stack development, website development, and custom software development, see more detail in [Services](https://goo.gl/EY1eSK). Feel free to contact us. 
+We are passionate in software development, research and development. We are currently working about **remote work**, **offshore development**, research, and development. see our [Services](https://goo.gl/EY1eSK).
 
 ![Pluto Solutions](https://github.com/plutosolutions/plutoSolutions-common/blob/master/images/logo%203d%201280x720/pluto-logo-quartz%201280x720.png)
 
-Our works relevant to Full Stack Developer, Front-End Developer, JavaScript Developer, Senior Software Developer, and Senior QA Automation Tester.
+We are working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Node.js, JavaScript, TypeScript, Angular JS, Angular 2.0+, React, and Redux.
 
-We are working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Entity Framework, LINQ, Node.js, webpack,JavaScript Development, ES5 and ES6, TypeScript, Angular JS, Angular 2.0+, React, and Redux.
+We are living in Chiang Mai, a creative city of Northern Thailand.
