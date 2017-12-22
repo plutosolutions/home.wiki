@@ -8,12 +8,8 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-We are interested in **Remote Work** and **Offshore Development** with following titles or roles. We are currently working on ASP.NET MVC, ASP.NET Core, C#.NET, Web API, PHP, Java, Entity Framework, LINQ, Node.js, webpack,JavaScript Development, ES5 and ES6, TypeScript, Angular JS, Angular 2.0+, React, and Redux.
+We are interested in **remote Work**, **offshore development**, research and development. We are currently working on ASP.NET MVC, ASP.NET Core, C#.NET, PHP, Java, Node.js, JavaScript, TypeScript, Angular JS, Angular 2.0+, React, and Redux.
 
-1. Full Stack Developer
-2. Front-End Developer
-3. JavaScript Developer
-4. Senior Software Developer
-5. Senior QA Automation Tester
-6. Software Development Manager
-7. Software Engineering Manager
+Our works relevant to full stack development, front-end development, JavaScript development, automation test, and continuous integration.
+
+Feel free to contact us.
